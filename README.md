@@ -1,5 +1,7 @@
 # Fast Charging Duration Prediction in Low-Temperature Conditions with Limited Data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24964393.svg)](https://doi.org/10.5281/zenodo.24964393)
+
 Code and data for the manuscript submitted to *IEEE Transactions on Transportation Electrification*.
 
 The proposed taper-aware two-stage framework predicts the fast charging duration at plug-in. It reconstructs the SOC-indexed power profile with separate pre-taper and post-taper power models, predicts the taper onset from the initial conditions and a yearly SOH estimate, and integrates the duration over 1% SOC steps. It is validated on 608 fast charging segments (577 evaluated) from four EVs operated in Shenyang, China, over the winters of 2023 and 2024.

@@ -20,6 +20,7 @@ authors:
     affiliation: "College of Automotive Engineering, Jilin University"
 license: MIT
 version: "2.0.0"
+doi: 10.5281/zenodo.24964393
 repository-code: "https://github.com/W2Icon/lowtemp-ev-charging-duration-v2"
 keywords:
   - electric vehicle
