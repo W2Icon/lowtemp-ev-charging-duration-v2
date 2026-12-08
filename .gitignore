@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Pipeline outputs (regenerable)
+/*.csv
+*.png
+
+# OS / editor
+.DS_Store
+.claude/

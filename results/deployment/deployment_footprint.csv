@@ -1,0 +1,5 @@
+﻿sub_model,size_MiB,trees,leaves
+LightGBM power (pre-taper),0.405,73,4599
+LightGBM power (post-taper),0.236,43,2709
+RF taper-onset regressor g,8.35,300,60293
+Total,8.992,416,67601

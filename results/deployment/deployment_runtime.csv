@@ -1,0 +1,2 @@
+﻿cpu,n_cores,os,python,rss_baseline_MiB,rss_imports_MiB,rss_loaded_MiB,peak_rss_MiB,model_ram_MiB,load_ms,n_segments,n_inferences,lat_mean_ms,lat_median_ms,lat_p95_ms,lat_max_ms,file_model_MiB,file_model_gz_MiB,file_n_eval_segments
+Apple M4 Pro,12,Darwin arm64,3.12.7,22.171875,175.25,256.25,258.203125,81.0,543.8716250937432,577,1731,2.990673220022902,2.97212484292686,3.3513130620121956,3.8125000428408384,8.991,1.548,577

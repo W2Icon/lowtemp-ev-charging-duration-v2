@@ -1,0 +1,16 @@
+﻿arm,taper_onset_MAE,n_V2_gap,vehicle
+C0_two_stage_no_SOH,4.694252873563219,41.0,fleet
+C_proposed,3.075862068965517,7.0,fleet
+D_oracle_onset,0.0,1.0,fleet
+C0_two_stage_no_SOH,2.6666666666666665,,V1
+C0_two_stage_no_SOH,4.461538461538462,,V2
+C0_two_stage_no_SOH,3.7394957983193278,,V3
+C0_two_stage_no_SOH,5.8313953488372094,,V4
+C_proposed,2.7037037037037037,,V1
+C_proposed,2.264957264957265,,V2
+C_proposed,3.7563025210084033,,V3
+C_proposed,3.2151162790697674,,V4
+D_oracle_onset,0.0,,V1
+D_oracle_onset,0.0,,V2
+D_oracle_onset,0.0,,V3
+D_oracle_onset,0.0,,V4

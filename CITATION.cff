@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Fast Charging Duration Prediction in Low-Temperature Conditions with Limited Data — code and data"
+type: software
+authors:
+  - family-names: Gu
+    given-names: Leqi
+    affiliation: "College of Automotive Engineering, Jilin University"
+  - family-names: Du
+    given-names: Xian
+    affiliation: "College of Automotive Engineering, Jilin University"
+  - family-names: Jin
+    given-names: Zejiang
+    affiliation: "College of Automotive Engineering, Jilin University"
+  - family-names: Zhang
+    given-names: Xinjie
+    affiliation: "State Key Laboratory of Automotive Chassis Integration and Bionics, Jilin University"
+  - family-names: Yuan
+    given-names: Xinmei
+    affiliation: "College of Automotive Engineering, Jilin University"
+license: MIT
+version: "2.0.0"
+repository-code: "https://github.com/W2Icon/lowtemp-ev-charging-duration-v2"
+keywords:
+  - electric vehicle
+  - fast charging
+  - low temperature
+  - charging duration prediction
+  - SOC
+preferred-citation:
+  type: article
+  title: "Fast Charging Duration Prediction in Low-Temperature Conditions with Limited Data"
+  authors:
+    - family-names: Gu
+      given-names: Leqi
+    - family-names: Du
+      given-names: Xian
+    - family-names: Jin
+      given-names: Zejiang
+    - family-names: Zhang
+      given-names: Xinjie
+    - family-names: Yuan
+      given-names: Xinmei

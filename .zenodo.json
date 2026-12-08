@@ -1,0 +1,39 @@
+{
+  "title": "Fast Charging Duration Prediction in Low-Temperature Conditions with Limited Data — code and data",
+  "upload_type": "software",
+  "description": "Code and data for the paper 'Fast Charging Duration Prediction in Low-Temperature Conditions with Limited Data'. A taper-aware two-stage framework predicting EV fast charging duration by reconstructing the SOC-indexed charging power profile, validated on 608 real-world fast charging segments (577 evaluated) from four EVs operated in Shenyang, China (winters of 2023 and 2024). Includes the preprocessing pipeline, the proposed model, RF/MLR/LightGBM/TFT benchmarks under identical vehicle-stratified, segment-grouped five-fold cross-validation, the ablation and ambient-temperature analyses, and the result tables reported in the paper. This version accompanies the revised manuscript.",
+  "creators": [
+    {
+      "name": "Gu, Leqi",
+      "affiliation": "College of Automotive Engineering, Jilin University"
+    },
+    {
+      "name": "Du, Xian",
+      "affiliation": "College of Automotive Engineering, Jilin University"
+    },
+    {
+      "name": "Jin, Zejiang",
+      "affiliation": "College of Automotive Engineering, Jilin University"
+    },
+    {
+      "name": "Zhang, Xinjie",
+      "affiliation": "State Key Laboratory of Automotive Chassis Integration and Bionics, Jilin University"
+    },
+    {
+      "name": "Yuan, Xinmei",
+      "affiliation": "College of Automotive Engineering, Jilin University"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "electric vehicle",
+    "fast charging",
+    "low temperature",
+    "charging duration prediction",
+    "state of charge",
+    "battery"
+  ],
+  "notes": "Funding: National Natural Science Foundation of China, Grants 52272393 and 52122216. An earlier version accompanying the initial submission is archived at https://doi.org/10.5281/zenodo.21338209.",
+  "language": "eng",
+  "version": "v2.0.0"
+}
